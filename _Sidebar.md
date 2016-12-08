@@ -7,4 +7,4 @@
 - [**Part 4**: Monitor a Reboot](Part-4.-Monitor-a-Reboot)
 - [**Part 5**: Automatically Launch on Boot](Part-5.-Automatically-Launch-on-Boot)
 - [**Part 6**: Process Dashboard](Part-6.-Process-Dashboard)
-- [**Part 7**: Notifications on Process Exit](Part-6.-Notifications-on-Process-Exit)
+- [**Part 7**: Notifications on Process Exit](Part-7.-Notifications-on-Process-Exit)
