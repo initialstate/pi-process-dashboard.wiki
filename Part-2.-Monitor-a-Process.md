@@ -36,7 +36,7 @@ MINUTES_BETWEEN_READS = 15
 # ---------------------------------
 ```
 
-The BUCKET_KEY specifies the data bucket our script will stream into. Make sure you use the same BUCKET_KEY for each script that you want to send data into the same dashboard. 
+The BUCKET_KEY specifies the data bucket our script will stream into. Make sure you use the same BUCKET_KEY for each script that should send data into the same dashboard. 
 
 The ACCESS_KEY is your unique Initial State account key. This key is used to send data into your account. You can find your ACCESS_KEY in the Streaming Access Keys section of your Initial State account settings.
 
