@@ -1,4 +1,4 @@
-#Raspberry Pi Process Dashboard
+#How to Remotely Monitor Your Raspberry Pi Processes
 ---
 _by Jamie Bailey, December 12, 2016_
 
