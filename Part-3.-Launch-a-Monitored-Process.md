@@ -20,8 +20,8 @@ nohup python $MONITOR_SCRIPT $VAR &
 
 To use this script, simply modify the two user settings at the top of the file.
 
-- PROCESS2RUN is the process you want to run and monitor. Specify the full pathname (we will use this in part 5).
-- MONITOR_SCRIPT is the script from step 2. Again, specify the full pathname.
+- PROCESS2RUN is the process you want to run and monitor. Specify the full path (we will use this in part 5).
+- MONITOR_SCRIPT is the script from step 2. Again, specify the full path.
 
 Before you run this script, you will need to make it an executable file. Run the following:
 
