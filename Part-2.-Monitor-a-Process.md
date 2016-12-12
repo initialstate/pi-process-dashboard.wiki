@@ -12,7 +12,7 @@ You will see a response that looks something like this
  3373 pts/0    00:00:00 ps
 ```
 
-If you want to find every running python process, you could use the following command:
+If you want to find every running python process, you can use the following command:
 
 ```
 $ ps -ef | grep py
