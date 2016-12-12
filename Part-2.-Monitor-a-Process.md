@@ -36,11 +36,9 @@ MINUTES_BETWEEN_READS = 15
 # ---------------------------------
 ```
 
-The BUCKET_KEY specifies the data bucket our script will stream into. Make sure you use the same BUCKET_KEY for each script that should send data into the same dashboard. 
-
-The ACCESS_KEY is your unique Initial State account key. This key is used to send data into your account. You can find your ACCESS_KEY in the Streaming Access Keys section of your Initial State account settings.
-
-The PROCESS_NAME is the name you want to display on your dashboard of the specific process that you are monitoring. For example, PROCESS_NAME = "Franklin Weather Station". 
+- BUCKET_KEY specifies the data bucket our script will stream into. Make sure you use the same BUCKET_KEY for each script that should send data into the same dashboard. 
+- ACCESS_KEY is your unique Initial State account key. This key is used to send data into your account. You can find your ACCESS_KEY in the Streaming Access Keys section of your Initial State account settings.
+- PROCESS_NAME is the name you want to display on your dashboard of the specific process that you are monitoring. For example, PROCESS_NAME = "Franklin Weather Station". 
 
 You can run this script as follows:
 
