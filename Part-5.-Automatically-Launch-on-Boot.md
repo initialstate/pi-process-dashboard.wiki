@@ -12,6 +12,6 @@ At the end of the file that opens, add the monitor_reboot script and the launch_
 
 Notice the monitor_reboot script is followed by "&&". This specifies that the monitor_reboot script should complete before the next command runs. If there is a power outage, it may take a few minutes for your network connection to be restored. After the delays specified in the monitor_reboot script expire, status updates will be sent to your dashboard and your process will be launched.
 
-Once this is in place, everything will be automated. Every time your Pi boots, your process dashboard will update and your process will launch. 
+Once this is in place, everything will be automated. Every time your Pi boots, your process dashboard will update and your process will launch and be monitored. 
 
 [<< Part 4: Monitor a Reboot](Part-4.-Monitor-a-Reboot) - [Part 6: Process Dashboard >>](Part-6.-Process-Dashboard)
