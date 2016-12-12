@@ -54,6 +54,6 @@ To run this script in the background w/o interruption:
 $ nohup python monitor_process.py <pid> &
 ```
 
-Manually finding the pid is cumbersome. Let's create another simply script that will find the pid automatically and launch our monitor_process script.
+Manually finding the pid is cumbersome. Let's create another simple script that will find the pid automatically and launch our monitor_process script.
 
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 3: Launch a Monitored Process >>](Part-3.-Launch-a-Monitored-Process)
