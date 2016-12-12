@@ -15,8 +15,8 @@ We are going to follow the Trigger notification setup process outlined at http:/
 9. Click the '+' button to add the action.
 10. Input any verification code if adding a new phone number or email to complete setup.
 
-Your trigger is now live and will fire when the condition is met. Click done to return to the main screen.
+Your trigger is now live and will fire whenever a process exits. Click done to return to the main screen.
 
-![PIR SMS](https://github.com/InitialState/wunderground-sensehat/wiki/img/AlertSMS.jpg)
+![PIR SMS](https://github.com/InitialState/pi-process-dashboard/wiki/img/sms.png)
 
 [<< Part 6: Process Dashboard](Part-6.-Process-Dashboard)
