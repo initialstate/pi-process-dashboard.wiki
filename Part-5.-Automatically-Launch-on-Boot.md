@@ -4,7 +4,7 @@ To automatically launch our scripts on boot, we will use crontab.
 $ crontab -e
 ```
 
-At the end of the file that opens, add the monitor_reboot script and the launch_process script. Specify the full path.
+At the end of the file that opens, add the monitor_reboot script and the launch_process script. Specify the full path. For example, you will add a single line that looks something like the following (with your specific path):
 
 ```
 @reboot python /home/pi/weather/monitor_reboot.py && /home/pi/weather/launch_process.sh
