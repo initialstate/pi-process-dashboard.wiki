@@ -52,8 +52,6 @@ To run this script in the background w/o interruption:
 $ nohup python monitor_process.py <pid> &
 ```
 
-> Note: The monitor_process script will only send "Running" or "Exited" if there is a change detected. You can easily modify this script to send a heartbeat of "Running" status updates by repeating the else: streamer.log/flush lines on lines 26-28 to line 35 (right before the time.sleep line).  
-
 Manually finding the pid is cumbersome. Let's create another simple script that will find the pid automatically and launch our monitor_process script.
 
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 3: Launch a Monitored Process >>](Part-3.-Launch-a-Monitored-Process)
