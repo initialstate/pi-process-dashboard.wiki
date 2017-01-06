@@ -1,4 +1,4 @@
-Whenever your run a program or script on your Pi, you initiate a process. Each running process will have a unique process ID number (pid). You can see every process owned by you by typing the following at your Pi's command prompt:
+Whenever you run a program or script on your Pi, you initiate a process. Each running process will have a unique process ID number (pid). You can see every process owned by you by typing the following at your Pi's command prompt:
 
 ```
 $ ps
