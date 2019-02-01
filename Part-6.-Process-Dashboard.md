@@ -1,6 +1,6 @@
-![Process Dashboard](https://github.com/InitialState/pi-process-dashboard/wiki/img/dashboard.png)
+![Process Dashboard](https://github.com/InitialState/pi-process-dashboard/wiki/img/process_dashboard.jpg)
 
-Each process that you monitor will add a data tile to your dashboard. This can be extremely useful if you have an application where multiple Pis are deployed across multiple locations. For example, if a Pi is used to monitor temperature in every room in your office building, you can quickly see the status of every Pi at-a-glance.
+Each process that you monitor will add a data tile to your dashboard. This can be extremely useful if you have an application where multiple Pis are deployed across multiple locations. For example, if a Pi is used to monitor temperature in every room in your office building, you can quickly see the status of every Pi at-a-glance. You can also see the last know IP address of each Pi on the same dashboard. 
 
 Adding additional tile data views such as the [histograms](https://support.initialstate.com/hc/en-us/articles/360002787432-Data-View-Type-Histogram?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Process%20Dashboard%20-%20%5BFUS%5D%20-%20Histogram%20Support%20Page) can be added to your dashboard. Check out our [support page](https://support.initialstate.com/hc/en-us/sections/360000629511-Tiles?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Process%20Dashboard%20-%20%5BFUS%5D%20-%20Tiles%20Support%20Page) to learn more about different available data types.
 
