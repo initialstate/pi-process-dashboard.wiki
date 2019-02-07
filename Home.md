@@ -1,6 +1,6 @@
 # Remotely Monitor Your Pi Processes and IP Addresses
 ---
-_by Jamie Bailey, December 12, 2016_
+_by Jamie Bailey_
 
 ![Process Dashboard Hero](https://github.com/InitialState/pi-process-dashboard/wiki/img/pi_process_dashboard.jpg)
 
